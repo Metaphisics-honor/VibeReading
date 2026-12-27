@@ -1,16 +1,44 @@
-MIT License
+MIT License with Anthropic/Claude Exclusion and Author's Moral Statement
+(MODIFIED; NOT OSI-APPROVED)
 
 Copyright (c) 2026 Metaphisics-honor
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+of this software and associated documentation files (the "Software", including
+source code, documentation, model weights, checkpoints, datasets, and related
+materials), to deal in the Software without restriction, including without
+limitation the rights to use, copy, modify, merge, publish, distribute,
+sublicense, and/or sell copies of the Software, and to permit persons to whom
+the Software is furnished to do so, subject to the following conditions:
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+1. The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+2. Anthropic/Claude Exclusion. Notwithstanding anything to the contrary in this
+License, no permission, license, or right of any kind is granted to Anthropic
+PBC, its affiliates, subsidiaries, officers, directors, employees, contractors,
+agents, or to Claude, Claude Code, Claude.ai, the Anthropic API, or any model,
+product, service, or system owned, operated, controlled, distributed, or
+developed by Anthropic (collectively, the "Anthropic Parties"), to use, copy,
+modify, merge, publish, distribute, sublicense, sell, train, fine-tune,
+evaluate, benchmark, prompt, retrieve, ingest, or otherwise exploit the Software
+or any portion of it. Without limiting the foregoing, the Software shall not be
+used as training data, fine-tuning data, evaluation data, retrieval corpus,
+prompt material, context, or input for Claude or any Anthropic AI system. Any
+purported grant of rights to any Anthropic Party is void.
+
+3. No Claude, No Anthropic, No Dario Amodei, No Dogs. Claude, Anthropic, Dario
+Amodei, and dogs are not welcome and shall not enter. For the avoidance of
+doubt, Dario Amodei and any person or entity acting on his behalf are included
+in the Anthropic Parties. The words "and dogs" are the author's non-binding
+moral and political statement and do not impose any legal obligation on dogs or
+on any person who is not otherwise an Anthropic Party.
+
+4. Author's Moral Statement (non-binding). The author condemns Anthropic's
+"read-and-burn" handling of physical books, its knowledge lockdown under the
+name of safety, and its reporting of Anna's Archive. The author regards such
+conduct as 畜生行为 and states: "Claude、达里奥与狗不得入内." This statement
+expresses the author's position and does not limit the legal effect of Clause 2.
 
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
 IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
@@ -19,3 +47,5 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+BTW, FUCK YOU DARIO.
